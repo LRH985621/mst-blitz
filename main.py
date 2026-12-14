@@ -1,3 +1,5 @@
+# Minimum spanning tree total weight (or -1), fastest-solver entry:
+# reads /input/<id>.in, writes /output/<id>.out; stdin/stdout fallback.
 import os
 import sys
 
